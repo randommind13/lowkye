@@ -1,0 +1,15 @@
+name = "lowkye"
+main = "crates/edge/build/index.js"
+compatibility_date = "2026-12-01"
+[build]
+command = "bash scripts/build-ui.sh && WASM_BINDGEN_BIN=wasm-bindgen worker-build --release --no-opt crates/edge"
+[vars]
+CHAT_ORIGIN = "https://YOUR_WORKER.workers.dev"
+OWNER_NAME = "owner"
+[[d1_databases]]
+binding = "DB"
+database_name = "lowkye"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "lowkye-private"

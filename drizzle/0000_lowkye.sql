@@ -1,0 +1,1 @@
+CREATE TABLE lowkye_room(id INTEGER PRIMARY KEY CHECK(id=1),revision INTEGER NOT NULL,epoch TEXT NOT NULL,data_key TEXT NOT NULL,object_key TEXT NOT NULL,garbage TEXT NOT NULL DEFAULT '[]');

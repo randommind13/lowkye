@@ -1,0 +1,57 @@
+/target/
+/dist/
+/outputs/
+/data/
+/crates/edge/build/
+/web/ui/
+/.openai/local*
+.env
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+*.key
+owner-link.txt
+reset.pending
+*.new
+
+# Deployment identity and local cloud credentials
+/.openai/hosting.json
+wrangler.toml
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.privacy-deny
+# Local state, private exports, backups, and private certificates
+control.json
+.lock
+owner-link*.txt
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.pem
+*.p12
+*.pfx
+/backup/
+/backups/
+/exports/
+chat-export*.json
+
+__pycache__/
+*.pyc
+
+# Generated standalone Cloudflare deployment config
+/wrangler.json
+
+# Local diagnostics and release packages
+*.log
+*.zip
+*.tar
+*.gz
+*.bundle
+*.keystore
+*.p8
+
